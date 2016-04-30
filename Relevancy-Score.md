@@ -1,6 +1,6 @@
 # How is it calculated?
 ___
-Definition:   
+**Definition:**   
 Relevancy is defined by how relevant a certain file is with respect to all the tests it is used in.
 It is arbitrarily defined based on a number of criteria that must be respected.
 ___
