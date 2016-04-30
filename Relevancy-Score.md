@@ -1,3 +1,1 @@
-# Welcome to the codecoverage_presenter wiki!
-
-# Relevancy
+# Relevancy Score
