@@ -1,7 +1,9 @@
-# How is it calculated?
-**Definition:**   
+# Definition
+
 **Relevancy** is defined by how relevant a certain file is with respect to all the tests it is used in.
 It is arbitrarily defined based on a number of criteria that must be respected.  
+
+# How is it calculated?
 
 For the majority of cases, we found the following equation to be the most suitable:  
 `f(x, y) = (2 * (1 / (1 + (x/y)))) - 1`  
