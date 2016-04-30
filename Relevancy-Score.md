@@ -50,4 +50,6 @@ Once the score drops from 100% it means that there are no tests which cover any 
 So far, the relevancy score is based on the uniqueness of a given source file with respect to all the tests it is needed in. But for more advanced queries such as `Given a set of patched files, which tests should I run?` there will need to be additional criteria taken into account so that the resulting score is much more meaningful. 
 
 # Features in progress or that need to be done.
-Currently, there is no way of determining a true relevancy of
+The way in which relevancy is calculated for `Given a set of patched files, which tests should I run?` will need to be modified to something which does not take into account the uniqueness of the files.  
+
+One of the solutions proposed so far will be using the minimum cover set of all tests which can completely cover the source file that is modified. After that set is obtained, we look through all the other tests and see if there are any tests which have the similarities in their path name, making tests that are closer to the source file with respect to the source tree have a higher relevancy score. A final pass may be possible which will increase or decrease the test scores based on whether or not the test is currently passing and the time it takes to run the test.
