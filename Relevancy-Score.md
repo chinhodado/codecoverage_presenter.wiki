@@ -26,7 +26,11 @@ This leaves us with a normalized function:
 The function can now give a relevancy score of 100% when `z = 0` and 0% when `z = 1`.
 ___
 
-The function is further simplified to:
+The function is further simplified to:  
+`f(x, y) = (y - x)/(y + x)` 
+
+In the calculation we use:
+`f(x, y) = (y - x)/(y + x **+ 1**)` 
 
 It is calculated [here](https://github.com/klahnakoski/ActiveData/blob/dev/active_data/jobs/codecoverage.py#L114).
 
