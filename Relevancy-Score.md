@@ -1,5 +1,9 @@
 # How is it calculated?
 ___
+Definition:   
+Relevancy is defined by how relevant a certain file is with respect to all the tests it is used in.
+It is arbitrarily defined based on a number of criteria that must be respected.
+___
 
 For the majority of cases, we found the following equation to be the most suitable:  
 `f(x, y) = (2 * (1 / (1 + (x/y)))) - 1`  
@@ -37,8 +41,7 @@ as we define y as `total number of tests - 1`.
 It is calculated [here](https://github.com/klahnakoski/ActiveData/blob/dev/active_data/jobs/codecoverage.py#L114).
 
 # Why is it useful?
-___
+
 
 # Features in progress or that need to be done.
-___
-
+Currently, there is no way of determining a true relevancy of
