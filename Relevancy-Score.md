@@ -1,6 +1,6 @@
 # How is it calculated?
 **Definition:**   
-Relevancy is defined by how relevant a certain file is with respect to all the tests it is used in.
+**Relevancy** is defined by how relevant a certain file is with respect to all the tests it is used in.
 It is arbitrarily defined based on a number of criteria that must be respected.  
 
 For the majority of cases, we found the following equation to be the most suitable:  
@@ -39,8 +39,10 @@ as we define y as `total number of tests - 1`.
 
 It is calculated [here](https://github.com/klahnakoski/ActiveData/blob/dev/active_data/jobs/codecoverage.py#L114).
 
-# Why is it useful?
+[Here](https://docs.google.com/spreadsheets/d/1EQV9bC2gBcv-vvUTipQqfnTslKxHI4EOGBhdnjBfsG8/edit#gid=1988763324) is a data sheet which can help in understanding how the function behaves. There are other sheets there with different functions attempting to produce the same score with a differing behaviour.
 
+# Why is it useful?
+The relevancy score is based on the uniqueness of the file. If it is a very unique file, then it will have a high relevancy score and vice versa. 
 
 # Features in progress or that need to be done.
 Currently, there is no way of determining a true relevancy of
