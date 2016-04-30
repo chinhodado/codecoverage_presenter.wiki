@@ -41,7 +41,7 @@ as we define y as `total number of tests - 1`.
 
 It is calculated [here](https://github.com/klahnakoski/ActiveData/blob/dev/active_data/jobs/codecoverage.py#L114).
 
-[Here](https://docs.google.com/spreadsheets/d/1EQV9bC2gBcv-vvUTipQqfnTslKxHI4EOGBhdnjBfsG8/edit#gid=1988763324) is a data sheet which can help in understanding how the function behaves. There are other sheets there with different functions attempting to produce the same score with a differing behavior.
+[Here](https://docs.google.com/spreadsheets/d/1EQV9bC2gBcv-vvUTipQqfnTslKxHI4EOGBhdnjBfsG8/edit#gid=1988763324) is a data sheet which can help in understanding how the function behaves. There are other sheets there with different functions attempting to produce the same score with a differing behavior. Sheet 3 and 4 contain the functions that are currently in use and sheet 4 also has the ability to have it's constant modified to produce a different behavior. 
 
 # Why is it useful?
 The relevancy score is based on the uniqueness of the file. If it is a very unique file, then it will have a high relevancy score and vice versa. As we calculate the score at a line-level granularity, we can also say that a score of 100% means that there exists a test (or many tests) which has lines covered in it that are not covered by any other test.
