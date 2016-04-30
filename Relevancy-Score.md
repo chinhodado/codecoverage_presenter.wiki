@@ -1,7 +1,9 @@
 # How is it calculated?
 
-For the majority of cases, we found the following equation to be the most suitable:  
+For the majority of cases, we found the following equation to be the most suitable: 
+___ 
 `f(x, y) = 2(1/1+(x/y)) - 1`  
+___
 where x is the minimum number of siblings, and y is the total possible number of siblings.
 
 The reason we chose this equation is by the following:
