@@ -30,7 +30,8 @@ The function is further simplified to:
 `f(x, y) = (y - x)/(y + x)` 
 
 In the calculation we use:
-`f(x, y) = (y - x)/(y + x **+ 1**)` 
+`f(x, y) = (y - x)/(y + x + 1)`  
+as we define y as `total number of tests - 1`. 
 
 It is calculated [here](https://github.com/klahnakoski/ActiveData/blob/dev/active_data/jobs/codecoverage.py#L114).
 
