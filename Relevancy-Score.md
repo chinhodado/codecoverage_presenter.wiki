@@ -1,14 +1,32 @@
 # How is it calculated?
 
 For the majority of cases, we found the following equation to be the most suitable:  
-`f(x, y) = 2(1/1+(x/y)) - 1`  
+`f(x, y) = (2 * (1 / (1 + (x/y)))) - 1`  
 where x is the minimum number of siblings, and y is the total possible number of siblings.
 
   
 The reason we chose this equation is by the following:
 ___
 We need a way to produce a relevancy score between 0% and 100% given that we have a fraction `z = (x/y)` where we must assign a score of 100% to the file if `z = 0` and a score of 0% if `z = 1`. Keep in mind that `0 <= z <= 1`.
+
+There are a couple of options for functions that we can use but we chose: 
+`f(z) = 1/(1 + z)`  
+
+Now, `f(z)` has the range `[0.5, 1]` for `0 <= z <= 1`.  
+
+We can normalize it with the following:  
+`0.5 <= f( 1>= z >= 0 ) <= 1`  
+`2(0.5) <= 2(f( 1>= z >= 0 )) <= 2(1)`  
+`1 - 1 <= 2(f( 1>= z >= 0 )) - 1 <= 2 - 1` 
+`0 <= 2(f( 1>= z >= 0 )) - 1 <= 1` 
+
+This leaves us with a normalized function:  
+`f(x, y) = (2 * (1 / (1 + z))) - 1` 
+
+The function can now give a relevancy score of 100% when `z = 0` and 0% when `z = 1`.
 ___
+
+The function is further simplified to:
 
 It is calculated [here](https://github.com/klahnakoski/ActiveData/blob/dev/active_data/jobs/codecoverage.py#L114).
 
