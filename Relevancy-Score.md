@@ -7,6 +7,7 @@ For the majority of cases, we found the following equation to be the most suitab
 `f(x, y) = (2 * (1 / (1 + (x/y)))) - 1`  
 where x is the minimum number of siblings, and y is the total possible number of siblings.
 
+We use the fraction `x/y` so that the score not only depends on the number of siblings but also the total number of tests.
   
 The reason we chose this equation is by the following:
 ___
