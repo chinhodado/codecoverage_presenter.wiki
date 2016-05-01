@@ -9,6 +9,8 @@ For the majority of cases, we found the following equation to be the most suitab
 `f(x, y) = (2 * (1 / (1 + (x/y)))) - 1`  
 where x is the minimum number of siblings, and y is the total possible number of siblings.
 
+We define a sibling as a test, so the minimum number of siblings is the minimum number of tests a line is used in and the total number of siblings is the total number of tests that the line could be used in.
+
 We use the fraction `x/y` so that the score not only depends on the number of siblings but also the total number of tests.
   
 The reason we chose this equation is by the following:
@@ -45,7 +47,9 @@ It is calculated [here](https://github.com/klahnakoski/ActiveData/blob/dev/activ
 
 # Why is it useful?
 The relevancy score is based on the uniqueness of the file. If it is a very unique file, then it will have a high relevancy score and vice versa. As we calculate the score at a line-level granularity, we can also say that a score of 100% means that there exists a test (or many tests) which has lines covered in it that are not covered by any other test.
-Once the score drops from 100% it means that there are no tests which cover any line uniquely but the closer it is to 100% the closer it is to having lines uniquely covered in a test. At, or approaching 0% will mean that the file in question is a very common file and is likely to be part of a set of irrelevant files that are used in testing. 
+Once the score drops from 100% it means that there are no tests which cover any line uniquely but the closer it is to 100% the closer it is to having lines uniquely covered in a test. At, or approaching 0% will mean that the file in question is a very common file and almost all lines are used equivalently throughout all the tests. It is also likely to be part of a set of irrelevant files that are used in testing but not being tested. 
+
+An example of where this relevancy score comes from would be the file `BrowserUtils.js`. It has a score of 100% because it has one line (193) which is uniquely used in the test `browser_CTP_plugins.js` even though many of it's other covered lines are used in other tests. A few more examples dealing with this file can be found here.
 
 So far, the relevancy score is based on the uniqueness of a given source file with respect to all the tests it is needed in. But for more advanced queries such as `Given a set of patched files, which tests should I run?` there will need to be additional criteria taken into account so that the resulting score is much more meaningful. 
 
