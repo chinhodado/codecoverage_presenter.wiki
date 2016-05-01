@@ -2,6 +2,8 @@
 
 Here are a couple of examples of some code coverage data that we have at our disposal:
 
+(Bolded line numbers are unique for the given comparison, bolded italicized line numbers are unique across all tests).
+
 ## Tests showing completely different lines covered:
 Test 1: [chrome://mochitests/content/browser/toolkit/mozapps/extensions/test/browser/test-window/browser_CTP_plugins.js](https://dxr.mozilla.org/mozilla-central/source/toolkit/modules/BrowserUtils.jsm#93-94,193,196,205-209,241,248)  
 Lines Covered: 93-94, 193, 196, 205-209, 241, 248
