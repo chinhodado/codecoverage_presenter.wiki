@@ -45,6 +45,13 @@ It is calculated [here](https://github.com/klahnakoski/ActiveData/blob/dev/activ
 
 [Here](https://docs.google.com/spreadsheets/d/1EQV9bC2gBcv-vvUTipQqfnTslKxHI4EOGBhdnjBfsG8/edit#gid=1988763324) is a data sheet which can help in understanding how the function behaves. There are other sheets there with different functions attempting to produce the same score with a differing behavior. Sheet 3 and 4 contain the functions that are currently in use and sheet 4 also has the ability to have it's constant modified to produce a different behavior. 
 
+## Side-Note
+
+If we want to know the proportion of tests which are above a certain relevancy score we can use the following inequality:  
+`(x/y) <= (2/(R+1)) - 1`  
+
+For example, if we want to know what proportion of tests will be above 70%, we can approximately deduce that ~17% of tests will be included in the top 70%. This is because `(x/y) ~= 0.17` which means that the fraction `(x/y)` cannot surpass 17%. Therefore, we can say that if over 17% of the total number of tests are touched, the relevancy will be under 70% and vice versa.
+
 # Why is it useful?
 The relevancy score is based on the uniqueness of the file. If it is a very unique file, then it will have a high relevancy score and vice versa. As we calculate the score at a line-level granularity, we can also say that a score of 100% means that there exists a test (or many tests) which has lines covered in it that are not covered by any other test.
 Once the score drops from 100% it means that there are no tests which cover any line uniquely but the closer it is to 100% the closer it is to having lines uniquely covered in a test. At, or approaching 0% will mean that the file in question is a very common file and almost all lines are used equivalently throughout all the tests. It is also likely to be part of a set of irrelevant files that are used in testing but not being tested. 
