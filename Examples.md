@@ -6,10 +6,10 @@ Here are a couple of examples of some code coverage data that we have at our dis
 
 ## Tests showing completely different lines covered:
 Test 1: [chrome://mochitests/content/browser/toolkit/mozapps/extensions/test/browser/test-window/browser_CTP_plugins.js](https://dxr.mozilla.org/mozilla-central/source/toolkit/modules/BrowserUtils.jsm#93-94,193,196,205-209,241,248)  
-Lines Covered: 93-94, 193, 196, 205-209, 241, 248
+Lines Covered: **93-94, _193_, 196, 205-209, 241, 248**
 
 Test 2: [chrome://mochitests/content/browser/browser/components/places/tests/browser/browser_435851_copy_query.js](https://dxr.mozilla.org/mozilla-central/source/toolkit/modules/BrowserUtils.jsm#240,246)  
-Lines Covered: 240, 246  
+Lines Covered: **240, 246**  
 
 ## Tests showing overlapping lines:
 Test 1: [chrome://mochitests/content/browser/browser/base/content/test/referrer/browser_referrer_middle_click.js](https://dxr.mozilla.org/mozilla-central/source/toolkit/modules/BrowserUtils.jsm#63-66,68-70,72-73,81,83,92-94,220-221,223-226,229-232,240-241,246,248)  
