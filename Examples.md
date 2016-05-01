@@ -1,6 +1,6 @@
 # Coverage
 
-Here are a couple of examples of some code coverage data that we have at our disposal:
+Here are a few examples of some code coverage data that we have at our disposal:
 
 (Bolded line numbers are unique for the given comparison, bolded italicized line numbers are unique across all tests).
 
