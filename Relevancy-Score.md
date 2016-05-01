@@ -23,10 +23,10 @@ There are a couple of options for functions that we can use but we chose:
 Now, `f(z)` has the range `[0.5, 1]` for `0 <= z <= 1`.  
 
 We can normalize it with the following:  
-`0.5 <= f( 1>= z >= 0 ) <= 1`   
-`2(0.5) <= 2(f( 1>= z >= 0 )) <= 2(1)`   
-`1 - 1 <= 2(f( 1>= z >= 0 )) - 1 <= 2 - 1`   
-`0 <= 2(f( 1>= z >= 0 )) - 1 <= 1`  
+`0.5 <= f( 1 >= z >= 0 ) <= 1`   
+`2(0.5) <= 2(f( 1 >= z >= 0 )) <= 2(1)`   
+`1 - 1 <= 2(f( 1 >= z >= 0 )) - 1 <= 2 - 1`   
+`0 <= 2(f( 1 >= z >= 0 )) - 1 <= 1`  
 
 This leaves us with a normalized function:  
 `f(x, y) = (2 * (1 / (1 + (x/y)))) - 1` 
