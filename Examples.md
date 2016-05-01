@@ -1,6 +1,6 @@
 # Coverage
 
-Here are a few examples of some code coverage data that we have at our disposal:
+Here are a few examples of some code coverage data that we have at our disposal, it is all based on the source file `BrowserUtils.js` :
 
 (Bolded line numbers are unique for the given comparison, bolded italicized line numbers are unique across all tests).
 
