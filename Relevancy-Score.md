@@ -49,6 +49,7 @@ It is calculated [here](https://github.com/klahnakoski/ActiveData/blob/dev/activ
 
 If we want to know the proportion of tests which are above a certain relevancy score we can use the following inequality:  
 `(x/y) <= (2/(R+1)) - 1`  
+where R is defined as the fractional relevancy score in the range [0, 1].
 
 For example, if we want to know what proportion of tests will be above 70%, we can approximately deduce that ~17% of tests will be included in the top 70%. This is because `(x/y) ~= 0.17` which means that the fraction `(x/y)` cannot surpass 17%. Therefore, we can say that if over 17% of the total number of tests are touched, the relevancy will be under 70% and vice versa.
 
